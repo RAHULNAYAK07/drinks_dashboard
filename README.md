@@ -186,7 +186,7 @@ The dashboard allows users to explore questions such as:
 
 # 📸 Dashboard Preview
 
-![Starbucks Dashboard](screenshots/starbucks-dashboard.png)
+![Starbucks Dashboard](https://github.com/RAHULNAYAK07/drinks_dashboard/blob/main/enjoy_coffee.png)
 
 ---
 
